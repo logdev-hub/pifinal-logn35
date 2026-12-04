@@ -1,0 +1,74 @@
+/* ===========================================================================
+   theme.css — cores da identidade LogPlanejados (extraídas do logo)
+   Fonte única de cores. style.css e app.js consomem apenas as variáveis.
+   Escuro é o padrão; o modo claro altera só a área de conteúdo, os cartões
+   e o painel de filtros. O menu lateral continua preto nos dois modos.
+   =========================================================================== */
+:root{
+  --gold-light:#EAD384;
+  --gold:#CE9649;
+  --gold-deep:#A8722A;
+  --bronze:#90623B;
+  --black:#0F0F0E;
+  --ice:#F0EFEC;
+
+  --side-bg:#141412;
+  --side-bg-2:#0B0B0A;
+  --side-text:#CFCDC6;
+  --side-faint:#85827A;
+  --side-line:rgba(206,150,73,.18);
+
+  --bg:#0F0F0E;
+  --surface:#1B1A18;
+  --surface-2:#242320;
+  --line:rgba(240,239,236,.09);
+  --line-strong:rgba(240,239,236,.18);
+  --text:#F0EFEC;
+  --text-2:#B5B3AC;
+  --text-3:#8A877F;
+  --accent:#EAD384;
+  --accent-soft:rgba(206,150,73,.14);
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+
+  /* gráficos (validados contra --surface) */
+  --series:#B98232;
+  --series-bad:#CF5F5B;
+  --series-ref:#B5B3AC;
+  --grid:rgba(240,239,236,.08);
+
+  --ok:#8FB36A;
+  --warn:#E3B04B;
+  --bad:#E07B77;
+
+  color-scheme:dark;
+}
+
+:root[data-theme="light"]{
+  --bg:#F4F2EC;
+  --surface:#FFFFFF;
+  --surface-2:#F7F5F0;
+  --line:rgba(15,15,14,.10);
+  --line-strong:rgba(15,15,14,.22);
+  --text:#17160F;
+  --text-2:#55534C;
+  --text-3:#76736B;
+  --accent:#85582F;
+  --accent-soft:rgba(168,114,42,.12);
+  --shadow:0 8px 24px rgba(60,45,20,.10);
+
+  --series:#A8722A;
+  --series-bad:#B04946;
+  --series-ref:#55534C;
+  --grid:rgba(15,15,14,.08);
+
+  --ok:#4E6B2C;
+  --warn:#8A5E0B;
+  --bad:#A33C39;
+
+  color-scheme:light;
+}
+
+::selection{ background:var(--gold); color:var(--black) }
+:focus-visible{ outline:2px solid var(--gold); outline-offset:2px }
+
+*{ scrollbar-width:thin; scrollbar-color:var(--bronze) transparent }
